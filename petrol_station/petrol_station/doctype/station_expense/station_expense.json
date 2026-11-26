@@ -1,0 +1,78 @@
+{
+ "doctype": "DocType",
+ "name": "Station Expense",
+ "module": "Petrol Station",
+ "custom": 1,
+ "autoname": "SE-.YYYY.-.####",
+ "is_submittable": 1,
+ "engine": "InnoDB",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "submit": 1,
+   "cancel": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "Accounts User",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "submit": 1,
+   "cancel": 1,
+   "report": 1
+  }
+ ],
+ "fields": [
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Day",
+   "reqd": 1,
+   "default": "Today",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "label": "What for",
+   "reqd": 1,
+   "in_list_view": 1,
+   "options": "Fuel purchase\\nSalary\\nRent\\nElectricity\\nWater\\nMaintenance\\nTransport\\nLicence and fees\\nOther"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Amount",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "paid_from",
+   "fieldtype": "Select",
+   "label": "Paid from",
+   "options": "Cash\\nBank\\nMobile money",
+   "default": "Cash",
+   "reqd": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "journal_entry",
+   "fieldtype": "Link",
+   "label": "Posted to accounts as",
+   "options": "Journal Entry",
+   "read_only": 1
+  }
+ ],
+ "title_field": "date",
+ "track_changes": 1
+}

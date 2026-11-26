@@ -1,0 +1,101 @@
+{
+ "doctype": "Workspace",
+ "name": "Petrol Station",
+ "label": "Petrol Station",
+ "title": "Petrol Station",
+ "module": "Petrol Station",
+ "app": "petrol_station",
+ "type": "Workspace",
+ "public": 1,
+ "is_hidden": 0,
+ "icon": "fuel",
+ "indicator_color": "orange",
+ "sequence_id": 2,
+ "content": "[{\"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\">Petrol Station</span>\", \"col\": 12}}, {\"type\": \"paragraph\", \"data\": {\"text\": \"Three simple entries a day - fuel sold, money spent, cash banked. Accounts post themselves.\", \"col\": 12}}, {\"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Sell fuel (daily)\", \"col\": 4}}, {\"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Record an expense\", \"col\": 4}}, {\"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Bank the cash\", \"col\": 4}}, {\"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Profit or loss\", \"col\": 4}}, {\"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Money in and out\", \"col\": 4}}, {\"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Every transaction\", \"col\": 4}}]",
+ "shortcuts": [
+  {
+   "type": "DocType",
+   "link_to": "Fuel Sale",
+   "label": "Sell fuel (daily)",
+   "doc_view": "List"
+  },
+  {
+   "type": "DocType",
+   "link_to": "Station Expense",
+   "label": "Record an expense",
+   "doc_view": "List"
+  },
+  {
+   "type": "DocType",
+   "link_to": "Bank Deposit",
+   "label": "Bank the cash",
+   "doc_view": "List"
+  },
+  {
+   "type": "Report",
+   "link_to": "Profit and Loss Statement",
+   "label": "Profit or loss",
+   "doc_view": null
+  },
+  {
+   "type": "Report",
+   "link_to": "Cash Flow",
+   "label": "Money in and out",
+   "doc_view": null
+  },
+  {
+   "type": "Report",
+   "link_to": "General Ledger",
+   "label": "Every transaction",
+   "doc_view": null
+  }
+ ],
+ "links": [
+  {
+   "type": "Card Break",
+   "label": "Daily work",
+   "link_count": 3
+  },
+  {
+   "type": "Link",
+   "label": "Fuel sold",
+   "link_to": "Fuel Sale",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "Expenses",
+   "link_to": "Station Expense",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Link",
+   "label": "Banking cash",
+   "link_to": "Bank Deposit",
+   "link_type": "DocType"
+  },
+  {
+   "type": "Card Break",
+   "label": "Reports",
+   "link_count": 3
+  },
+  {
+   "type": "Link",
+   "label": "Profit or loss",
+   "link_to": "Profit and Loss Statement",
+   "link_type": "Report"
+  },
+  {
+   "type": "Link",
+   "label": "Money in and out",
+   "link_to": "Cash Flow",
+   "link_type": "Report"
+  },
+  {
+   "type": "Link",
+   "label": "Every transaction",
+   "link_to": "General Ledger",
+   "link_type": "Report"
+  }
+ ]
+}
